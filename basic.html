@@ -1111,7 +1111,7 @@ dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
   update();
 })();
 </script><script>
-const WORKER='https://falling-sky-7997.algobotbuilder.workers.dev';
+const WORKER='https://falling-sky-7997.traderrepository.workers.dev';
 function currentPremiumTotal(){return document.querySelectorAll('input.download-pick[data-edition="Premium"]:checked').length*2999/100 || [...document.querySelectorAll('.bot-card')].filter(c=>c.querySelector('.edition:checked')?.value==='Premium').length*2999/100;}
 function selectedPremiumIds(){return [...document.querySelectorAll('.bot-card')].filter(c=>c.querySelector('.edition:checked')?.value==='Premium').map(c=>c.dataset.bot.trim().toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''));}
 function quotedUsd(q){for(const key of ['usd_price','total_usd','amount_usd','usd_amount','price_usd']){if(q[key]!==undefined && q[key]!==null && q[key]!=='')return Number(q[key]);}return null;}
